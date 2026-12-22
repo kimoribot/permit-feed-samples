@@ -1,0 +1,11 @@
+permit_id,issued,address,zip,work_type,trade,value_usd,source_url
+7172672-CN,2026-12-02,3001 24TH AVE S,98144,Addition/Alteration,solar,381040.0,https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7172672-CN
+7129978-CN,2026-10-29,2622 W NEWTON ST,98199,Addition/Alteration,solar,78433.0,https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7129978-CN
+7154470-CN,2026-09-30,4030 7TH AVE NE,98105,Addition/Alteration,solar,4560.0,https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7154470-CN
+7161883-CN,2026-09-10,8823 ASHWORTH AVE N,98103,Addition/Alteration,solar,48000.0,https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7161883-CN
+7161920-CN,2026-09-09,8823 ASHWORTH AVE N,98103,Addition/Alteration,solar,48000.0,https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7161920-CN
+7109838-CN,2026-02-24,7201 BEACON AVE S,98108,Addition/Alteration,solar,1200000.0,https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7109838-CN
+7112516-CN,2025-10-20,1003 5TH AVE N,98109,Addition/Alteration,solar,6000.0,https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7112516-CN
+7072027-CN,2025-08-18,2655 NW MARKET ST,98107,Addition/Alteration,solar,338200.0,https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7072027-CN
+7087210-CN,2025-08-16,7344 40TH AVE NE,,Addition/Alteration,solar,130000.0,https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7087210-CN
+7093552-CN,2025-06-27,10542 DAYTON AVE N,98133,Addition/Alteration,solar,2200.0,https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7093552-CN
