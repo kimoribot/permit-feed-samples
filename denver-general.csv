@@ -1,0 +1,11 @@
+permit_id,issued,address,zip,work_type,trade,value_usd,source_url
+2026-RESCON-0002558,2026-12-19,1655 S FRANKLIN ST,,Phased Construction,general,15000.0,https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316
+2026-RESCON-0002562,2026-12-19,1645 S FRANKLIN ST,,Phased Construction,general,15000.0,https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316
+2026-RESCON-0003741,2026-12-18,2927 N OSCEOLA ST,,Repair/Replace,general,5704.0,https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316
+2026-RESCON-0001325,2026-12-18,18 S MADISON ST,,New Building,general,650000.0,https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316
+2026-RESCON-0003945,2026-12-18,2685 S DAYTON WAY 212 APT,,Alteration/Tenant Finish,general,14000.0,https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316
+2026-RESCON-0001300,2026-12-18,9 POLO FIELD LN,,Alteration/Tenant Finish,general,,https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316
+2026-RESCON-0003959,2026-12-18,858 N ELATI ST,,Alteration/Tenant Finish,general,60000.0,https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316
+2026-RESCON-0003698,2026-12-18,6903 E WESLEY AVE,,Repair/Replace,general,47953.0,https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316
+2026-RESCON-0003960,2026-12-18,1374 N TAMARAC ST,,Alteration/Tenant Finish,general,38000.0,https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316
+2026-RESCON-0003840,2026-12-18,2605 N STUART ST SHORING,,New Building,general,490000.0,https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316
