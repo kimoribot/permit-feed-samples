@@ -1,0 +1,11 @@
+permit_id,issued,address,zip,work_type,trade,value_usd,source_url
+1991-001015 BP,2026-12-18,5015 AVENUE G,78751,Building Permit,roofing,2000.0,https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=601005
+2026-080976 BP,2026-12-17,2902 THOUSAND OAKS DR,78746,Building Permit,roofing,1.0,https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=13726629
+2026-160727 BP,2026-12-17,6030 W US 290 HWY SVRD WB,78735,Building Permit,roofing,,https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=13817904
+1998-012675 BP,2026-12-17,7900 JAMES ANDER ST,78745,Building Permit,roofing,12400.0,https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=657032
+2024-160993 BP,2026-12-16,2802 MOUNTAIN LAUREL DR,78703,Building Permit,roofing,37000.0,https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=13441235
+2026-157817 BP,2026-12-16,1305 TOWN CREEK DR UNIT 8,78741,Building Permit,roofing,,https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=13814505
+2026-161330 BP,2026-12-16,4412 AVENUE B,78751,Building Permit,roofing,1.0,https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=13818620
+2026-156754 BP,2026-12-16,10801 N MOPAC EXPY SVRD NB,78759,Building Permit,roofing,,https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=13813313
+2026-160266 BP,2026-12-15,2058 S LAMAR BLVD,78704,Building Permit,roofing,,https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=13817401
+2026-161002 BP,2026-12-15,1906 ROBBINS PL,78705,Building Permit,roofing,,https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=13818215
