@@ -1,0 +1,11 @@
+permit_id,issued,address,zip,work_type,trade,value_usd,source_url
+B200480882,2026-12-20,2128 N HUDSON AVE,,Nonstructural Interior Work,electrical,1200.0,https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu
+B200524913,2026-12-20,6057 N LAWNDALE AVE,,Electrical Work,electrical,1000.0,https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu
+B200522237,2026-12-20,6653 S MOZART ST,,Electrical Work,electrical,2250.0,https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu
+B200524918,2026-12-20,5405 N MULLIGAN AVE,,Electrical Work,electrical,1500.0,https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu
+B200523552,2026-12-20,990 N LAKE SHORE DR,,Electrical Work,electrical,7500.0,https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu
+B200524919,2026-12-20,10960 S ALBANY AVE,,Electrical Work,electrical,4000.0,https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu
+B200524902,2026-12-19,2534 W CULLOM AVE,,Electrical Work,electrical,300.0,https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu
+B200523415,2026-12-19,11922 S PERRY AVE,,Electrical Work,electrical,15000.0,https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu
+B200523294,2026-12-18,5823 W GUNNISON ST,,Electrical Work,electrical,2000.0,https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu
+B200523620,2026-12-18,3419 W CORTLAND ST,,Electrical Work,electrical,3000.0,https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu
