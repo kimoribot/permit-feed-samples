@@ -19,6 +19,21 @@ Contractor and owner names are never included — the feed drops them at ingest.
 Columns: `permit_id, issued, address, zip, work_type, trade, value_usd, source_url`.
 `source_url` links to the city's own record for every row — check any row against the source.
 
+## Use permit data in your code (free API)
+
+Same permits, free over HTTP: newest 200 rows per query, 100 requests/day with a
+free key (one email, no signup). Grab a key at
+[symlink.online/api#get-key](https://symlink.online/api#get-key), then:
+
+```bash
+curl -H "X-API-Key: YOUR_KEY" \
+  "https://symlink.online/v1/permits/recent?metro=austin&days=30"
+```
+
+Returns JSON rows with `issued`, `address`, `zip`, `work_type`, `trade`,
+`value_usd`, and `source_url` per permit. Swap `metro` for `seattle`, `denver`,
+or `chicago`; optional `trade=` (e.g. `roofing`) and `days=1..365`.
+
 ## Want all the rows?
 
 The hosted feed gives you every permit as filtered CSV, refreshed daily:
